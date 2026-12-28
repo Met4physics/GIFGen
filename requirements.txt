@@ -1,0 +1,5 @@
+numpy==2.1.2
+Pillow==11.0.0
+opencv-python-headless==4.11.0.86
+jsonschema==4.26.0
+onnxruntime==1.32.0
