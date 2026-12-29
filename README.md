@@ -4,7 +4,8 @@
   205 tasks · 7 pools · 19 dimensions
 </p>
 <p align="center">
-  <a href="https://huggingface.co/datasets/Met4physics/GIFGen-Bench"><img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/dataset-on-hf-md.svg" alt="GIFGen-Bench on Hugging Face" height="30"></a>
+  <a href="https://arxiv.org/pdf/2612.44940" title="arXiv:2612.44940"><img align="middle" src="https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv:2612.44940" height="27"></a>&nbsp;
+  <a href="https://huggingface.co/datasets/Met4physics/GIFGen-Bench"><img align="middle" src="https://huggingface.co/datasets/huggingface/badges/resolve/main/dataset-on-hf-md.svg" alt="GIFGen-Bench on Hugging Face" height="27"></a>
 </p>
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
